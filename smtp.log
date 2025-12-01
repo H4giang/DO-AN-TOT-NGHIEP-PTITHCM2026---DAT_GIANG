@@ -1,0 +1,1445 @@
+[INFO] Malware scanner module loaded successfully
+
+======================================================================
+  SMTP SERVER WITH SPAM FILTERING
+======================================================================
+  Listening on: 0.0.0.0:25
+  Spam Threshold: 5.0
+  Press Ctrl+C to stop
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320979.56364@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe (20480 bytes, application/octet-stream)
+  📎 Scanning attachment: 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe (20480 bytes)
+    Hash: 0cfc34fa76228b1a...
+    ❌ ClamAV: INFECTED - Win.Malware.Fugrafa-10040661-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Malware.Fugrafa-10040661-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Malware.Fugrafa-10040661-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 367
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320982.590156@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe (38400 bytes, application/octet-stream)
+  📎 Scanning attachment: 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe (38400 bytes)
+    Hash: 0d7d4dc173c88c4f...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 57/76 engines detected malware
+       Threats: Bkav:W32.AIDetectMalware.CS, Lionic:Trojan.Win32.Razy.4!c, AVG:Win32:Trojan-gen...
+  ❌ VERDICT: MALWARE (VirusTotal: 57/76)
+    ❌ MALWARE: Malware detected by 57/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 57/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 368
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320985.707925@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe (24576 bytes, application/octet-stream)
+  📎 Scanning attachment: 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe (24576 bytes)
+    Hash: 0dc2ab0ccf783fb3...
+    ❌ ClamAV: INFECTED - Win.Trojan.Syndicasec-1
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-1
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-1 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 369
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320988.329011@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe (57344 bytes, application/octet-stream)
+  📎 Scanning attachment: 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe (57344 bytes)
+    Hash: 0eb038e7e5edd6ac...
+    ❌ ClamAV: INFECTED - Win.Trojan.Syndicasec-6609573-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-6609573-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-6609573-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 370
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320991.240781@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe (32800 bytes, application/octet-stream)
+  📎 Scanning attachment: 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe (32800 bytes)
+    Hash: 0f0663fc26b18212...
+    ❌ ClamAV: INFECTED - Unix.Exploit.CVE_2021_4034-9951525-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Unix.Exploit.CVE_2021_4034-9951525-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Unix.Exploit.CVE_2021_4034-9951525-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 371
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320993.587826@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe (100352 bytes, application/octet-stream)
+  📎 Scanning attachment: 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe (100352 bytes)
+    Hash: 0ff80e4db32d1d45...
+    ❌ ClamAV: INFECTED - Win.Loader.Shadowpad-10019487-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Loader.Shadowpad-10019487-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Loader.Shadowpad-10019487-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 372
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764320996.617937@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe (34304 bytes, application/octet-stream)
+  📎 Scanning attachment: 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe (34304 bytes)
+    Hash: 4bfe2216ee636573...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 59/76 engines detected malware
+       Threats: Bkav:W32.Common.089A1AB4, Lionic:Trojan.Win64.Agent.tpGD, Cynet:Malicious (score: 99)...
+  ❌ VERDICT: MALWARE (VirusTotal: 59/76)
+    ❌ MALWARE: Malware detected by 59/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 59/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 373
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin
+Sender IP: 103.151.241.49
+Message-ID: <1764320999.557721@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 0.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 0.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 0.00 + 5.00 = 5.00 → SAFE
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin (806912 bytes, application/octet-stream)
+  📎 Scanning attachment: 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin (806912 bytes)
+    Hash: 4c1dc737915d76b7...
+    ⚠️  ClamAV: ERROR - 
+  ✅ VERDICT: CLEAN
+    ✅ CLEAN
+  [PASSED] All checks passed!
+  [SAVED] Database ID: 374
+  [FORWARD] Delivering to 103.90.220.167:25...
+  [SUCCESS] Delivered!
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764321003.808946@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe (178176 bytes, application/octet-stream)
+  📎 Scanning attachment: 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe (178176 bytes)
+    Hash: 4cb020a66fdbc99b...
+    ❌ ClamAV: INFECTED - Win.Malware.Reshell-10026065-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Malware.Reshell-10026065-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Malware.Reshell-10026065-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 375
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4cef5835072bb0290a05f9c5281d4a614733f480ba7f1904ae91325a10a15a04.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764321006.647619@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4cef5835072bb0290a05f9c5281d4a614733f480ba7f1904ae91325a10a15a04.exe (53248 bytes, application/octet-stream)
+  📎 Scanning attachment: 4cef5835072bb0290a05f9c5281d4a614733f480ba7f1904ae91325a10a15a04.exe (53248 bytes)
+    Hash: 4cef5835072bb029...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 59/76 engines detected malware
+       Threats: Bkav:W32.AIDetectMalware, Lionic:Trojan.Win32.PlugX.4!c, MicroWorld-eScan:Gen:Variant.Graftor.759565...
+  ❌ VERDICT: MALWARE (VirusTotal: 59/76)
+    ❌ MALWARE: Malware detected by 59/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 59/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 376
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4e39bc95e35323ab586d740725a1c8cbcde01fe453f7c4cac7cced9a26e42cc9.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764321009.482266@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4e39bc95e35323ab586d740725a1c8cbcde01fe453f7c4cac7cced9a26e42cc9.exe (13824 bytes, application/octet-stream)
+  📎 Scanning attachment: 4e39bc95e35323ab586d740725a1c8cbcde01fe453f7c4cac7cced9a26e42cc9.exe (13824 bytes)
+    Hash: 4e39bc95e35323ab...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 62/76 engines detected malware
+       Threats: Lionic:Trojan.Win32.Regin.4!c, tehtris:Generic.Malware, CTX:dll.trojan.regin...
+  ❌ VERDICT: MALWARE (VirusTotal: 62/76)
+    ❌ MALWARE: Malware detected by 62/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 62/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 377
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: 
+ [MALWARE TEST] File: {71257279-042b-371d-a1d3-fbf8d2fadffa} (Copy).exe
+Sender IP: 103.151.241.49
+Message-ID: <1764321012.403806@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 {71257279-042b-371d-a1d3-fbf8d2fadffa} (Copy).exe (346112 bytes, application/octet-stream)
+  📎 Scanning attachment: {71257279-042b-371d-a1d3-fbf8d2fadffa} (Copy).exe (346112 bytes)
+    Hash: d765e722e295969c...
+    ❌ ClamAV: INFECTED - Win.Trojan.Cryptolocker-2
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 378
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File: {71257279-042b-371d-a1d3-fbf8d2fadffa}.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764321015.693077@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 {71257279-042b-371d-a1d3-fbf8d2fadffa}.exe (346112 bytes, application/octet-stream)
+  📎 Scanning attachment: {71257279-042b-371d-a1d3-fbf8d2fadffa}.exe (346112 bytes)
+    Hash: d765e722e295969c...
+    ❌ ClamAV: INFECTED - Win.Trojan.Cryptolocker-2
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 379
+======================================================================
+
+[RCPT] Checking: a@b12.siagabaja.com
+[RCPT] REJECT: Domain b12.siagabaja.com not configured
+('3.134.148.59', 48124) unrecognised: GET
+('3.134.148.59', 48124) unrecognised: HOST:
+('3.134.148.59', 48124) unrecognised: USER-AGENT:
+('3.134.148.59', 48124) unrecognised: ACCEPT:
+('3.134.148.59', 48124) unrecognised: ACCEPT-ENCODING:
+('3.134.148.59', 48124) too many bogus commands
+('3.134.148.59', 33790) unrecognised: GET
+('3.134.148.59', 33790) unrecognised: HOST:
+('3.134.148.59', 33790) unrecognised: USER-AGENT:
+('3.134.148.59', 33790) unrecognised: ACCEPT:
+('3.134.148.59', 33790) unrecognised: ACCEPT-ENCODING:
+('3.134.148.59', 33790) too many bogus commands
+('3.134.148.59', 44956) unrecognised:   4       
+('3.134.148.59', 34032) unrecognised: SSH-2.0-GO
+('3.134.148.59', 56228) unrecognised:   4       
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+('20.118.24.61', 51956) unrecognised: MGLNDD_103.151.241.59_25
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: a@b12.siagabaja.com
+[RCPT] REJECT: Domain b12.siagabaja.com not configured
+('64.62.156.152', 29436) unrecognised: GET
+('64.62.156.152', 29436) unrecognised: HOST:
+('64.62.156.152', 29436) unrecognised: USER-AGENT:
+('64.62.156.152', 29436) unrecognised: ACCEPT:
+('64.62.156.152', 29436) unrecognised: ACCEPT-ENCODING:
+('64.62.156.152', 29436) too many bogus commands
+('3.137.73.221', 36786) unrecognised: GET
+('3.137.73.221', 36786) unrecognised: HOST:
+('3.137.73.221', 36786) unrecognised: USER-AGENT:
+('3.137.73.221', 36786) unrecognised: ACCEPT:
+('3.137.73.221', 36786) unrecognised: ACCEPT-ENCODING:
+('3.137.73.221', 36786) too many bogus commands
+('3.137.73.221', 38072) unrecognised: GET
+('3.137.73.221', 38072) unrecognised: HOST:
+('3.137.73.221', 38072) unrecognised: USER-AGENT:
+('3.137.73.221', 38072) unrecognised: ACCEPT:
+('3.137.73.221', 38072) unrecognised: ACCEPT-ENCODING:
+('3.137.73.221', 38072) too many bogus commands
+('3.137.73.221', 44680) unrecognised:   4       
+('3.137.73.221', 54144) unrecognised: SSH-2.0-GO
+('3.137.73.221', 39804) unrecognised:   4       
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+('45.82.78.100', 41714) unrecognised: 
+('45.82.78.100', 41714) unrecognised:   
+('20.169.107.167', 56558) unrecognised: MGLNDD_103.151.241.59_25
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478903.761853@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe (20480 bytes, application/octet-stream)
+  📎 Scanning attachment: 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe (20480 bytes)
+    Hash: 0cfc34fa76228b1a...
+    ❌ ClamAV: INFECTED - Win.Malware.Fugrafa-10040661-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Malware.Fugrafa-10040661-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Malware.Fugrafa-10040661-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 380
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478906.9647@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe (38400 bytes, application/octet-stream)
+  📎 Scanning attachment: 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe (38400 bytes)
+    Hash: 0d7d4dc173c88c4f...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 57/76 engines detected malware
+       Threats: Bkav:W32.AIDetectMalware.CS, Lionic:Trojan.Win32.Razy.4!c, AVG:Win32:Trojan-gen...
+  ❌ VERDICT: MALWARE (VirusTotal: 57/76)
+    ❌ MALWARE: Malware detected by 57/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 57/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 381
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478910.356056@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe (24576 bytes, application/octet-stream)
+  📎 Scanning attachment: 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe (24576 bytes)
+    Hash: 0dc2ab0ccf783fb3...
+    ❌ ClamAV: INFECTED - Win.Trojan.Syndicasec-1
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-1
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-1 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 382
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478912.984452@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe (57344 bytes, application/octet-stream)
+  📎 Scanning attachment: 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe (57344 bytes)
+    Hash: 0eb038e7e5edd6ac...
+    ❌ ClamAV: INFECTED - Win.Trojan.Syndicasec-6609573-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-6609573-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-6609573-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 383
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478915.933141@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe (32800 bytes, application/octet-stream)
+  📎 Scanning attachment: 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe (32800 bytes)
+    Hash: 0f0663fc26b18212...
+    ❌ ClamAV: INFECTED - Unix.Exploit.CVE_2021_4034-9951525-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Unix.Exploit.CVE_2021_4034-9951525-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Unix.Exploit.CVE_2021_4034-9951525-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 384
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478918.287551@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe (100352 bytes, application/octet-stream)
+  📎 Scanning attachment: 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe (100352 bytes)
+    Hash: 0ff80e4db32d1d45...
+    ❌ ClamAV: INFECTED - Win.Loader.Shadowpad-10019487-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Loader.Shadowpad-10019487-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Loader.Shadowpad-10019487-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 385
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478921.338005@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe (34304 bytes, application/octet-stream)
+  📎 Scanning attachment: 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe (34304 bytes)
+    Hash: 4bfe2216ee636573...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 59/76 engines detected malware
+       Threats: Bkav:W32.Common.089A1AB4, Lionic:Trojan.Win64.Agent.tpGD, Cynet:Malicious (score: 99)...
+  ❌ VERDICT: MALWARE (VirusTotal: 59/76)
+    ❌ MALWARE: Malware detected by 59/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 59/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 386
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin
+Sender IP: 103.151.241.49
+Message-ID: <1764478924.781063@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 0.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 0.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 0.00 + 5.00 = 5.00 → SAFE
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin (806912 bytes, application/octet-stream)
+  📎 Scanning attachment: 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin (806912 bytes)
+    Hash: 4c1dc737915d76b7...
+    ⚠️  ClamAV: ERROR - 
+  ✅ VERDICT: CLEAN
+    ✅ CLEAN
+  [PASSED] All checks passed!
+  [SAVED] Database ID: 387
+  [FORWARD] Delivering to 103.90.220.167:25...
+  [SUCCESS] Delivered!
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478927.460263@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe (178176 bytes, application/octet-stream)
+  📎 Scanning attachment: 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe (178176 bytes)
+    Hash: 4cb020a66fdbc99b...
+    ❌ ClamAV: INFECTED - Win.Malware.Reshell-10026065-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Malware.Reshell-10026065-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Malware.Reshell-10026065-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 388
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4cef5835072bb0290a05f9c5281d4a614733f480ba7f1904ae91325a10a15a04.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478930.331357@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4cef5835072bb0290a05f9c5281d4a614733f480ba7f1904ae91325a10a15a04.exe (53248 bytes, application/octet-stream)
+  📎 Scanning attachment: 4cef5835072bb0290a05f9c5281d4a614733f480ba7f1904ae91325a10a15a04.exe (53248 bytes)
+    Hash: 4cef5835072bb029...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 59/76 engines detected malware
+       Threats: Bkav:W32.AIDetectMalware, Lionic:Trojan.Win32.PlugX.4!c, MicroWorld-eScan:Gen:Variant.Graftor.759565...
+  ❌ VERDICT: MALWARE (VirusTotal: 59/76)
+    ❌ MALWARE: Malware detected by 59/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 59/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 389
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4e39bc95e35323ab586d740725a1c8cbcde01fe453f7c4cac7cced9a26e42cc9.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478933.73171@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4e39bc95e35323ab586d740725a1c8cbcde01fe453f7c4cac7cced9a26e42cc9.exe (13824 bytes, application/octet-stream)
+  📎 Scanning attachment: 4e39bc95e35323ab586d740725a1c8cbcde01fe453f7c4cac7cced9a26e42cc9.exe (13824 bytes)
+    Hash: 4e39bc95e35323ab...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 62/76 engines detected malware
+       Threats: Lionic:Trojan.Win32.Regin.4!c, tehtris:Generic.Malware, CTX:dll.trojan.regin...
+  ❌ VERDICT: MALWARE (VirusTotal: 62/76)
+    ❌ MALWARE: Malware detected by 62/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 62/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 390
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: 
+ [MALWARE TEST] File: {71257279-042b-371d-a1d3-fbf8d2fadffa} (Copy).exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478937.080497@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 {71257279-042b-371d-a1d3-fbf8d2fadffa} (Copy).exe (346112 bytes, application/octet-stream)
+  📎 Scanning attachment: {71257279-042b-371d-a1d3-fbf8d2fadffa} (Copy).exe (346112 bytes)
+    Hash: d765e722e295969c...
+    ❌ ClamAV: INFECTED - Win.Trojan.Cryptolocker-2
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 391
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File: {71257279-042b-371d-a1d3-fbf8d2fadffa}.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764478940.442516@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 {71257279-042b-371d-a1d3-fbf8d2fadffa}.exe (346112 bytes, application/octet-stream)
+  📎 Scanning attachment: {71257279-042b-371d-a1d3-fbf8d2fadffa}.exe (346112 bytes)
+    Hash: d765e722e295969c...
+    ❌ ClamAV: INFECTED - Win.Trojan.Cryptolocker-2
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Cryptolocker-2 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 392
+======================================================================
+
+('45.142.154.14', 40138) unrecognised:   
+('45.142.154.14', 40138) unrecognised:       #          * (	
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493766.936196@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe (20480 bytes, application/octet-stream)
+  📎 Scanning attachment: 0cfc34fa76228b1afc7ce63e284a23ce1cd2927e6159b9dea9702ad9cb2a6300.exe (20480 bytes)
+    Hash: 0cfc34fa76228b1a...
+    ❌ ClamAV: INFECTED - Win.Malware.Fugrafa-10040661-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Malware.Fugrafa-10040661-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Malware.Fugrafa-10040661-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 393
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493770.367307@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe (38400 bytes, application/octet-stream)
+  📎 Scanning attachment: 0d7d4dc173c88c4f72c8f9f419ae8473d044f4b3e8f32e4a0f34fe4bbc698776.exe (38400 bytes)
+    Hash: 0d7d4dc173c88c4f...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 57/76 engines detected malware
+       Threats: Bkav:W32.AIDetectMalware.CS, Lionic:Trojan.Win32.Razy.4!c, AVG:Win32:Trojan-gen...
+  ❌ VERDICT: MALWARE (VirusTotal: 57/76)
+    ❌ MALWARE: Malware detected by 57/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 57/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 394
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493773.400519@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe (24576 bytes, application/octet-stream)
+  📎 Scanning attachment: 0dc2ab0ccf783fb39028326a7e8b0ba4eaa148020ec05fc26313ef2bf70f700f.exe (24576 bytes)
+    Hash: 0dc2ab0ccf783fb3...
+    ❌ ClamAV: INFECTED - Win.Trojan.Syndicasec-1
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-1
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-1 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 395
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493776.004571@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe (57344 bytes, application/octet-stream)
+  📎 Scanning attachment: 0eb038e7e5edd6ac1b4eee8dd1c51b6d94da24d02ba705e7e7f10b41edf701c2.exe (57344 bytes)
+    Hash: 0eb038e7e5edd6ac...
+    ❌ ClamAV: INFECTED - Win.Trojan.Syndicasec-6609573-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-6609573-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Syndicasec-6609573-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 396
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493778.879788@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe (32800 bytes, application/octet-stream)
+  📎 Scanning attachment: 0f0663fc26b18212485149e3e22c3dd4b8900ea8dca7c084dbe09fef02cfdade.exe (32800 bytes)
+    Hash: 0f0663fc26b18212...
+    ❌ ClamAV: INFECTED - Unix.Exploit.CVE_2021_4034-9951525-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Unix.Exploit.CVE_2021_4034-9951525-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Unix.Exploit.CVE_2021_4034-9951525-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 397
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493781.319173@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe (100352 bytes, application/octet-stream)
+  📎 Scanning attachment: 0ff80e4db32d1d45a0c2afdfd7a1be961c0fbd9d43613a22a989f9024cc1b1e9.exe (100352 bytes)
+    Hash: 0ff80e4db32d1d45...
+    ❌ ClamAV: INFECTED - Win.Loader.Shadowpad-10019487-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Loader.Shadowpad-10019487-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Loader.Shadowpad-10019487-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 398
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493784.301027@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe (34304 bytes, application/octet-stream)
+  📎 Scanning attachment: 4bfe2216ee63657312af1b2507c8f2bf362fdf1d63c88faba397e880c2e39430.exe (34304 bytes)
+    Hash: 4bfe2216ee636573...
+    ✅ ClamAV: CLEAN
+    🔍 Double-checking with VirusTotal...
+    🔍 VirusTotal: Checking hash...
+    📊 VirusTotal: 59/76 engines detected malware
+       Threats: Bkav:W32.Common.089A1AB4, Lionic:Trojan.Win64.Agent.tpGD, Cynet:Malicious (score: 99)...
+  ❌ VERDICT: MALWARE (VirusTotal: 59/76)
+    ❌ MALWARE: Malware detected by 59/76 antivirus engines
+  [BLOCKED] MALWARE: Malware detected by 59/76 antivirus engines | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 399
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin
+Sender IP: 103.151.241.49
+Message-ID: <1764493787.258692@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 0.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 0.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 0.00 + 5.00 = 5.00 → SAFE
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin (806912 bytes, application/octet-stream)
+  📎 Scanning attachment: 4c1dc737915d76b7ce579abddaba74ead6fdb5b519a1ea45308b8c49b950655c.bin (806912 bytes)
+    Hash: 4c1dc737915d76b7...
+    ❌ ClamAV: INFECTED - Win.Trojan.Petya-6312160-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Trojan.Petya-6312160-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Trojan.Petya-6312160-0
+  [SAVED] Database ID: 400
+======================================================================
+
+[RCPT] Checking: test@dattest.site
+[RCPT] ACCEPT: test@dattest.site
+
+======================================================================
+[EMAIL] NEW EMAIL RECEIVED!
+======================================================================
+From: test@dangtiendat.online
+To: ['test@dattest.site']
+Subject: [MALWARE TEST] File:
+ 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe
+Sender IP: 103.151.241.49
+Message-ID: <1764493792.623218@gw>
+----------------------------------------------------------------------
+[PROCESSING] test@dattest.site
+  [INFO] Domain ID: 1, Backend: 103.90.220.167:25, Spam Threshold: 5.0
+  [FILTER] Checking blacklist/whitelist rules...
+  [FILTER] Checking spam score...
+  [SPAM CHECK] Score: 4.00, Threshold: 5.0 → SAFE
+  [SPAM] Base score: 4.00
+  [AUTH] Checking SPF/DKIM/DMARC...
+  [SPF] Result: pass
+  [DKIM] Result: fail
+  [DMARC] Policy: none
+  [AUTH PENALTY] DKIM FAIL → +5.0 points
+  [SPAM TOTAL] 4.00 + 5.00 = 9.00 → SPAM
+  [MALWARE] Scanning attachments...
+  [ATTACHMENTS] Found 1 attachment(s)
+    📎 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe (178176 bytes, application/octet-stream)
+  📎 Scanning attachment: 4cb020a66fdbc99b0bce2ae24d5684685e2b1e9219fbdfda56b3aace4e8d5f66.exe (178176 bytes)
+    Hash: 4cb020a66fdbc99b...
+    ❌ ClamAV: INFECTED - Win.Malware.Reshell-10026065-0
+  ❌ VERDICT: MALWARE (ClamAV)
+    ❌ MALWARE: Malware detected by ClamAV: Win.Malware.Reshell-10026065-0
+  [BLOCKED] MALWARE: Malware detected by ClamAV: Win.Malware.Reshell-10026065-0 | SPAM: Score 9.00 > 5.0
+  [SAVED] Database ID: 401
+======================================================================
+
+('64.62.197.32', 14830) unrecognised: GET
+('64.62.197.32', 14830) unrecognised: HOST:
+('64.62.197.32', 14830) unrecognised: USER-AGENT:
+('64.62.197.32', 14830) unrecognised: ACCEPT:
+('64.62.197.32', 14830) unrecognised: ACCEPT-ENCODING:
+('64.62.197.32', 14830) too many bogus commands
+('45.140.222.67', 54572) unrecognised: GET
+('45.140.222.67', 54572) unrecognised: HOST:
+('45.140.222.67', 54572) unrecognised: USER-AGENT:
+('45.140.222.67', 54572) unrecognised: ACCEPT:
+('45.140.222.67', 54572) unrecognised: CONNECTION:
+('45.140.222.67', 54572) too many bogus commands
+('123.125.21.158', 32802) unrecognised:   
+('123.125.21.158', 32802) unrecognised:       #          * (	
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: spameri@tiscali.it
+[RCPT] REJECT: Domain tiscali.it not configured
+[RCPT] Checking: a@b12.siagabaja.com
+[RCPT] REJECT: Domain b12.siagabaja.com not configured
+('45.140.222.67', 40490) unrecognised: GET
+('45.140.222.67', 40490) unrecognised: HOST:
+('45.140.222.67', 40490) unrecognised: USER-AGENT:
+('45.140.222.67', 40490) unrecognised: ACCEPT:
+('45.140.222.67', 40490) unrecognised: CONNECTION:
+('45.140.222.67', 40490) too many bogus commands
+('184.105.139.67', 5056) unrecognised: GET
+('184.105.139.67', 5056) unrecognised: HOST:
+('184.105.139.67', 5056) unrecognised: USER-AGENT:
+('184.105.139.67', 5056) unrecognised: ACCEPT:
+('184.105.139.67', 5056) unrecognised: ACCEPT-ENCODING:
+('184.105.139.67', 5056) too many bogus commands
